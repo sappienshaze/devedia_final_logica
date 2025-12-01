@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Mandarina Skincare</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://use.typekit.net/ipd4uls.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        
+        <header>
+            <h1>Mandarina Skincare</h1>
+            <img id="img-banner" src="img/header.jpg" alt="banner decorativo abstracto">
+            <nav>
+                <a class="boton-volver" href="index.html">VOLVER A LA PÁGINA PRINCIPAL</a>
+            </nav>
+        </header>
+
+        <section id="contacto">
+            <h2>¿Querés saber más sobre nuestros productos?</h2>
+            <form action="mailto:mandarina@skincare.com" method="post" enctype="text/plain">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribí tu nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Escribí tu correo" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+        
+    </div>
+    
+</body>
+</html>

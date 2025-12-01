@@ -1,0 +1,354 @@
+body {
+    background-image: url(img/background.png);
+    background-size: cover;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: rgb(234, 234, 234);
+    text-shadow: 1px 1px 2px black;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: larger;
+}
+
+.contenedor-principal {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+#banner-promocion {
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 0;
+}
+
+#banner-promocion p {
+    margin: 0;
+    font-size: 16px;
+}
+
+#banner-promocion img {
+    width: 20px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+header {
+    font-family: "futura-pt", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+/*LOGO H1*/
+h1 {
+    background-color: rgb(234, 234, 234);
+    background-image: url(img/isologo_vector.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    margin-top: 0;
+    margin-bottom: 0;
+    text-align: center;
+    height: 180px;
+    padding: 20px;
+    text-indent: -9999px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+h2 {
+    font-family: "futura-pt", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+#img-banner {
+    width: 100%;
+    height: 100px;
+    border-radius: 0 0 15px 15px;
+}
+
+/* NAV */
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(19, 165, 122);
+}
+
+nav li {
+    list-style-type: none;
+}
+
+nav .menu {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav .menu li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.menu li a { 
+    background-color: #85cece;
+    border-radius: 15px;
+    padding: 10px 18px;
+    display: block;
+} 
+
+/* SECCIÓN INICIO */
+.inicio {
+    text-align: center;
+    border-radius: 15px;
+    background-color: #4c9898a1;
+    padding: 50px;
+    margin-top: 40px;
+}
+
+#inicio-titulo {
+    font-size: 60px;
+}
+
+.descripcion-marca {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* SECCIÓN PRODUCTOS */
+#productos h2 {
+    text-align: center;
+    margin-top: 50px;
+    background-color: black;
+    border-radius: 15px 15px 0 0;
+    padding: 20px;
+}
+
+.productos {
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.productos h3 {
+    text-align: center;
+    background-color: black;
+    border-radius: 15px;
+    padding: 10px 18px;
+    margin: 10px;
+}
+
+.productos p {
+    font-size: 16px;
+    color: black;
+    padding: 5px 10px;
+}
+
+.productos article {
+    display: inline-block;
+    width: 280px;
+    margin: 15px;
+    vertical-align: top;
+}
+
+.productos article img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+/* SECCIÓN DIAGNÓSTICO */
+#diagnostico {
+    background-color: #4c9898a1;
+    border-radius: 30px;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+.contenedor-diagnostico {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*float*/
+.caja-interior {
+    background-color: #3c7777;
+    padding: 40px;
+    border-radius: 15px;
+    width: 45%;
+    float: left;
+    box-sizing: border-box;
+}
+
+.caja-img {
+    width: 45%;
+    float: right;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.caja-img img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+}
+
+.contenedor-diagnostico::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.caja-interior h2 {
+    margin-top: 0;
+}
+
+.caja-interior h3 {
+    border-style: groove;
+    border-color: #4db0b0;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+}
+
+.caja-interior p {
+    font-size: 16px;
+}
+
+.boton-diagnostico {
+    border-style: groove;
+    border-color: aqua;
+    background-color: #4c9898;
+    text-align: center;
+    display: inline-block;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.boton-diagnostico:hover {
+    background-color: #3c7777;
+}
+
+/* FOOTER */
+#footer {
+    background-color: rgba(0, 0, 0, 0.829);
+    color: #69d8d8;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 15px 15px 0 0;
+    padding: 80px;
+    margin-top: 50px;
+}
+
+#footer p {
+    font-size: 16px;
+}
+
+.contacto {
+    width: 60%;
+    float: left;
+}
+
+.redes-sociales {
+    width: 35%;
+    float: right;
+    text-align: right;
+}
+
+#footer::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.mailto {
+    color: #69d8d8;
+    text-decoration: underline;
+}
+
+.mailto:hover {
+    color: #85cece;
+}
+
+.redes-sociales img {
+    width: 80px;
+    margin-left: 20px;
+}
+
+.redes-sociales img:hover {
+    opacity: 0.7;
+}
+
+/* PÁGINA CONTACTO */
+.boton-volver {
+    font-size: 20px;
+    background-color: #85cece;
+    border-radius: 15px;
+    padding: 10px 18px;
+    display: block;
+    text-align: center;
+    margin: 15px auto;
+    max-width: 300px;
+    text-decoration: none;
+    color: black;
+}
+
+.boton-volver:hover {
+    background-color: #4c9898;
+    color: white;
+}
+
+#contacto {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #4c9898;
+    border-radius: 15px;
+}
+
+#contacto h2 {
+    text-align: center;
+}
+
+#contacto form label {
+    display: block;
+    margin-top: 10px;
+}
+
+#contacto input,
+#contacto textarea {
+    width: 95%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: "futura-pt", sans-serif;
+    margin-top: 5px;
+}
+
+#contacto button {
+    background: #b94fb4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 700;
+    margin-top: 15px;
+    width: 100%;
+}
+
+#contacto button:hover {
+    background: #e6782f;
+}
